@@ -1,1 +1,1 @@
-Vault passphrase: LifeIsFair
+Vault passphrase (rotated): LifeisUnfair
